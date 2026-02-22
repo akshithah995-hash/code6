@@ -1,0 +1,28 @@
+HTML Code
+<div class="bg-container d-flex flex-column justify-content-end">
+        <p class="box1">Box1</p>
+        <p class="box2">Box2</p>
+    </div>
+
+CSS code:
+.bg-container {
+    background-color: #86d2f2;
+    height: 100vh;
+    padding: 20px;
+}
+
+.box1 {
+    background-color: #4b6cb7;
+    color: white;
+    height: 150px;
+    width: 150px;
+    padding: 10px;
+}
+
+.box2 {
+    background-color: #3b5998;
+    color: white;
+    height: 150px;
+    width: 150px;
+    padding: 10px;
+}
